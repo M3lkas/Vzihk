@@ -1,0 +1,4 @@
+Actual socket datagrams, not an OS/Wireshark capture.
+Plaintext datagrams: 20; marker visible.
+Encrypted datagrams: 22; marker absent in every packet.
+Unique outgoing encrypted nonces: 10/10.

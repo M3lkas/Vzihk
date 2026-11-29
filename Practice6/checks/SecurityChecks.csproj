@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>disable</Nullable></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../unity-patch/Assets/Scripts/Core/*.cs"/>
+    <Compile Include="../unity-patch/Assets/Scripts/Network/*.cs"/>
+    <Compile Include="../unity-patch/Assets/Scripts/Replication/*.cs"/>
+    <Compile Include="../unity-patch/Assets/Scripts/Security/*.cs"/>
+    <Reference Include="BouncyCastle.Cryptography"><HintPath>../unity-patch/Assets/Plugins/BouncyCastle.Cryptography.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,7 @@
+PROXY ORIGIN READY 127.0.0.1:11004 AES-256-GCM; remote direct access disabled by loopback bind
+JOIN гонщик=2 127.0.0.1:51963
+SERVER NITRO rider=2 seq=16 ACCEPT
+SERVER NITRO rider=2 seq=17 REJECT cooldown/fuel/throttle
+SERVER NITRO rider=2 seq=18 REJECT cooldown/fuel/throttle
+SERVER NITRO rider=2 seq=19 REJECT cooldown/fuel/throttle
+SERVER NITRO rider=2 seq=20 REJECT cooldown/fuel/throttle

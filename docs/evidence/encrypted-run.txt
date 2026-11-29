@@ -1,0 +1,11 @@
+Mode=AES-256-GCM server_received=10 echoes=10 auth_rejected=0 replay_rejected=0
+echo VZIHK NITRO throttle=1 lap=5
+echo VZIHK NITRO throttle=1 lap=5
+echo VZIHK NITRO throttle=1 lap=5
+echo VZIHK NITRO throttle=1 lap=5
+echo VZIHK NITRO throttle=1 lap=5
+echo VZIHK NITRO throttle=1 lap=5
+echo VZIHK NITRO throttle=1 lap=5
+echo VZIHK NITRO throttle=1 lap=5
+echo VZIHK NITRO throttle=1 lap=5
+echo VZIHK NITRO throttle=1 lap=5

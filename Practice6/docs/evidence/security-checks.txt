@@ -1,0 +1,25 @@
+PASS same crypto demo used by Unity passes
+PASS X25519 and HKDF agree
+PASS independent directional keys
+PASS low-order X25519 key rejected
+PASS AES-256-GCM roundtrip
+PASS ciphertext tamper rejected, no plaintext released
+PASS AAD tamper rejected
+PASS wrong key rejected
+PASS empty payload authenticated
+PASS AES-GCM interoperates with independent .NET implementation
+PASS reordered UDP packets accepted once
+PASS duplicate ciphertext rejected
+PASS forged high counter rejected
+PASS forged counter cannot poison replay window
+PASS header length tamper rejected
+PASS every transmission uses a fresh nonce
+PASS packets older than replay window rejected
+PASS truncated packet rejected
+PASS maximum encrypted datagram fits 1200-byte budget
+PASS lost handshake recovered; proxy tamper and replay rejected
+PASS plaintext gameplay cannot downgrade secure server
+PASS real encrypted UDP race connects
+PASS movement and practice-5 replication work through encryption
+PASS both directions encrypted
+ALL SECURITY CHECKS PASSED

@@ -1,0 +1,10 @@
+CONNECTED player=2
+NITRO reaction_ms=0,0 CSP=True
+NITRO reaction_ms=0,0 CSP=True
+СЕРВЕР: нитро отклонено, кулдаун/топливо/нет газа
+NITRO reaction_ms=0,0 CSP=True
+NITRO reaction_ms=0,0 CSP=True
+СЕРВЕР: нитро отклонено, кулдаун/топливо/нет газа
+NITRO reaction_ms=0,0 CSP=True
+СЕРВЕР: нитро отклонено, кулдаун/топливо/нет газа
+PROXY CLIENT connected=True moved=True nitro=True actors=40 authenticated_packets=641

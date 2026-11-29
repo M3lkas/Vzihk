@@ -1,0 +1,6 @@
+VZ PR6 UNITY PASS: crypto demo, handshake, encrypted UDP movement and world replication
+VZ BUILD OK: Releases/Windows-Practice6/Vzihk.exe
+Unity exit code: 0
+Windows x64 PE and required game/crypto libraries verified.
+Archive SHA256: b6e84bbeea01a29303c9efec5f1f3fdcae1e995442eb7e0c6a20e8133a06bfdb
+Windows runtime launch not tested on this Mac.
