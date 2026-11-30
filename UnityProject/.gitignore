@@ -1,0 +1,15 @@
+# Generated Unity files: recreated when the project is opened.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/Releases/
+.vs/
+.idea/
+*.csproj
+*.sln
+*.user
+.DS_Store
